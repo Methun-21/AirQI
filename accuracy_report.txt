@@ -1,42 +1,42 @@
 =========================================================================
                 AIRAWARE - RIGOROUS BENCHMARK & ABLATION REPORT          
 =========================================================================
-Generated: 2026-11-29 05:53:04
-Total Dataset: 35589 records | Train: 30250 | Out-of-Time Test: 5339
+Generated: 2026-12-06 06:02:00
+Total Dataset: 35689 records | Train: 30335 | Out-of-Time Test: 5354
 
 1. OUT-OF-TIME TEMPORAL SPLIT EVALUATION (Ablation vs Baselines)
 -------------------------------------------------------------------------
 Model / Architecture             | MAE (µg/m³)  | RMSE (µg/m³)   | R² Score  
 -------------------------------------------------------------------------
-1. Naive Persistence (Lag-1)     | 28.15        | 49.81          | 0.462     
-2. Seasonal-Naive Climatology    | 67.14        | 84.48          | -0.548    
-3. LightGBM (Primary)            | 25.18        | 42.38          | 0.61      
-4. Stacking Ensemble (4-Model)   | 24.52        | 42.27          | 0.612     
+1. Naive Persistence (Lag-1)     | 28.35        | 49.96          | 0.473     
+2. Seasonal-Naive Climatology    | 67.06        | 84.44          | -0.505    
+3. LightGBM (Primary)            | 25.35        | 42.62          | 0.617     
+4. Stacking Ensemble (4-Model)   | 24.77        | 42.51          | 0.619     
 -------------------------------------------------------------------------
 
 2. UNCERTAINTY QUANTIFICATION (Quantile LightGBM P10-P90)
 -------------------------------------------------------------------------
-Empirical 80% Prediction Interval Coverage (PICP): 72.26%
-Mean Prediction Interval Width (MPIW):            57.14 µg/m³
+Empirical 80% Prediction Interval Coverage (PICP): 71.54%
+Mean Prediction Interval Width (MPIW):            56.08 µg/m³
 
 3. LEAVE-ONE-STATION-OUT (LOSO) SPATIAL GENERALIZATION
 -------------------------------------------------------------------------
 Held-Out Station           | LightGBM MAE   | LightGBM R² 
 -------------------------------------------------------------------------
-Connaught Place            | 19.03          | 0.9         
-Karol Bagh                 | 19.02          | 0.898       
-Chandni Chowk              | 18.98          | 0.926       
-Dwarka                     | 18.45          | 0.918       
-Saket                      | 13.51          | 0.92        
-Rohini                     | 20.55          | 0.931       
-Lajpat Nagar               | 28.89          | 0.849       
-Mayur Vihar                | 18.88          | 0.917       
-Vasant Kunj                | 13.53          | 0.92        
-Delhi University           | 18.93          | 0.925       
+Connaught Place            | 19.06          | 0.898       
+Karol Bagh                 | 19.0           | 0.898       
+Chandni Chowk              | 18.95          | 0.925       
+Dwarka                     | 18.4           | 0.918       
+Saket                      | 13.53          | 0.92        
+Rohini                     | 20.57          | 0.931       
+Lajpat Nagar               | 28.8           | 0.85        
+Mayur Vihar                | 18.85          | 0.916       
+Vasant Kunj                | 13.5           | 0.919       
+Delhi University           | 19.05          | 0.924       
 -------------------------------------------------------------------------
-OVERALL SPATIAL LOSO       | 18.98          | 0.912       
+OVERALL SPATIAL LOSO       | 18.97          | 0.911       
 
 4. SMOG-SPIKE SUBSET EVALUATION (PM2.5 > 150 µg/m³)
 -------------------------------------------------------------------------
-LightGBM MAE on Spikes:     38.66 µg/m³ (vs Persistence: 38.23 µg/m³)
+LightGBM MAE on Spikes:     38.0 µg/m³ (vs Persistence: 37.91 µg/m³)
 =========================================================================
