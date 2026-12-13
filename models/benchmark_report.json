@@ -1,104 +1,104 @@
 {
-  "evaluation_timestamp": "2026-12-06T06:02:00.708108",
-  "train_samples": 30335,
-  "test_samples": 5354,
+  "evaluation_timestamp": "2026-12-13T11:55:31.129567",
+  "train_samples": 30429,
+  "test_samples": 5370,
   "temporal_split_metrics": {
     "persistence_baseline": {
-      "mae": 28.35,
-      "rmse": 49.96,
-      "r2": 0.473
+      "mae": 28.48,
+      "rmse": 49.99,
+      "r2": 0.475
     },
     "seasonal_climatology": {
-      "mae": 67.06,
-      "rmse": 84.44,
-      "r2": -0.505
+      "mae": 66.44,
+      "rmse": 83.89,
+      "r2": -0.478
     },
     "lightgbm_primary": {
-      "mae": 25.35,
-      "rmse": 42.62,
-      "r2": 0.617
+      "mae": 25.58,
+      "rmse": 42.77,
+      "r2": 0.616
     },
     "stacking_ensemble": {
-      "mae": 24.77,
-      "rmse": 42.51,
-      "r2": 0.619
+      "mae": 25.19,
+      "rmse": 42.89,
+      "r2": 0.614
     },
-    "uncertainty_picp_80": 71.54,
-    "mean_interval_width": 56.08
+    "uncertainty_picp_80": 70.52,
+    "mean_interval_width": 56.39
   },
   "smog_spike_metrics": {
-    "sample_count": 2004,
+    "sample_count": 2065,
     "lightgbm": {
-      "mae": 38.0,
-      "rmse": 59.58,
-      "r2": 0.127
+      "mae": 37.93,
+      "rmse": 59.14,
+      "r2": 0.117
     },
     "persistence": {
-      "mae": 37.91,
-      "rmse": 65.76,
-      "r2": -0.064
+      "mae": 37.81,
+      "rmse": 65.18,
+      "r2": -0.073
     }
   },
   "loso_spatial_cv": {
     "by_station": {
       "Connaught Place": {
-        "mae": 19.06,
-        "rmse": 29.83,
-        "r2": 0.898
+        "mae": 19.02,
+        "rmse": 29.69,
+        "r2": 0.899
       },
       "Karol Bagh": {
-        "mae": 19.0,
-        "rmse": 29.67,
+        "mae": 19.03,
+        "rmse": 29.66,
         "r2": 0.898
       },
       "Chandni Chowk": {
-        "mae": 18.95,
+        "mae": 18.99,
         "rmse": 29.48,
         "r2": 0.925
       },
       "Dwarka": {
-        "mae": 18.4,
-        "rmse": 28.9,
-        "r2": 0.918
+        "mae": 18.41,
+        "rmse": 28.78,
+        "r2": 0.919
       },
       "Saket": {
-        "mae": 13.53,
-        "rmse": 22.04,
+        "mae": 13.51,
+        "rmse": 22.1,
         "r2": 0.92
       },
       "Rohini": {
-        "mae": 20.57,
-        "rmse": 30.79,
-        "r2": 0.931
+        "mae": 20.68,
+        "rmse": 30.94,
+        "r2": 0.93
       },
       "Lajpat Nagar": {
-        "mae": 28.8,
-        "rmse": 44.7,
-        "r2": 0.85
+        "mae": 28.99,
+        "rmse": 45.25,
+        "r2": 0.845
       },
       "Mayur Vihar": {
-        "mae": 18.85,
-        "rmse": 29.73,
+        "mae": 18.91,
+        "rmse": 29.68,
         "r2": 0.916
       },
       "Vasant Kunj": {
-        "mae": 13.5,
-        "rmse": 22.2,
+        "mae": 13.48,
+        "rmse": 22.17,
         "r2": 0.919
       },
       "Delhi University": {
-        "mae": 19.05,
-        "rmse": 30.49,
+        "mae": 18.98,
+        "rmse": 30.41,
         "r2": 0.924
       }
     },
     "overall_lgbm": {
-      "mae": 18.97,
-      "rmse": 30.35,
+      "mae": 19.0,
+      "rmse": 30.41,
       "r2": 0.911
     },
     "overall_persistence": {
-      "mae": 21.6,
+      "mae": 21.62,
       "rmse": 36.85,
       "r2": 0.869
     }
