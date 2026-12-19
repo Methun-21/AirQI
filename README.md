@@ -1,3 +1,25 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,55:0E3A5C,100:00D4FF&height=190&section=header&text=AIRAWARE%20/%20AirQI&fontSize=42&fontColor=E6EDF7&fontAlignY=38&desc=Probabilistic%20PM2.5%20Forecasting%20%26%20Eco-Routing%20Engine&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="AIRAWARE / AirQI"/>
+
+</div>
+
+<div align="center">
+
+<img src="assets/dashboard_mockup.png" width="90%" alt="AIRAWARE Dashboard Mockup"/>
+
+<sub><b>AIRAWARE Dashboard &amp; Eco-Routing Preview</b></sub>
+
+<br/>
+
+<img src="accuracy_plot.png" width="85%" alt="Model Accuracy & Evaluation Plot"/>
+
+<sub><b>Model Evaluation &amp; Accuracy Plot</b></sub>
+
+</div>
+
+---
+
 # AIRAWARE: Probabilistic Spatiotemporal PM2.5 Estimation & Eco-Routing Engine 🌍💨
 
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12+-3776AB?style=flat&logo=python&logoColor=white)](https://python.org)
